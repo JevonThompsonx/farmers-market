@@ -63,7 +63,7 @@
     "prettier": "3.10.2",
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vite": "6.4.6",
     "vitest": "4.1.12"
   },
